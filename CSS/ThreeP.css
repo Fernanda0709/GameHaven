@@ -1,0 +1,44 @@
+/* Portada: franja ancha con la animación 3D */
+#home { position: relative; }
+
+.custom-product-image {
+    position: relative;
+    width: 100%;
+    height: clamp(280px, 48vh, 440px);
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* Resplandor detrás de la animación */
+.custom-product-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(123, 44, 255, 0.30), transparent 65%);
+    pointer-events: none;
+}
+
+.custom-product-image canvas {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Logo centrado sobre la animación */
+.center-image {
+    width: clamp(120px, 16vw, 210px);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.hero-texto { padding: 0.5rem 20px 0; }
+
+.hero-lema {
+    font-size: clamp(1rem, 2.2vw, 1.25rem);
+    color: var(--texto-suave);
+    margin-bottom: 1.2rem;
+}
