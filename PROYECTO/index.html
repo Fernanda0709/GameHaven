@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GameHaven: próximos lanzamientos, noticias, tips y recomendaciones de videojuegos.">
+    <title>GameHaven</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="CONTENIDO/LOGO.png">
+
+    <!-- Estilos propios -->
+    <link href="CSS/styles.css" rel="stylesheet">
+    <link href="CSS/Carusel.css" rel="stylesheet">
+    <link href="CSS/NavBar.css" rel="stylesheet">
+    <link href="CSS/Lanzamientos.css" rel="stylesheet">
+    <link href="CSS/ThreeP.css" rel="stylesheet">
+    <link href="CSS/Nosotros.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark" aria-label="Navegación principal">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#home">GameHaven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ultimos-lanzamientos">Próximos lanzamientos</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Conoce más
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#noticias">Noticias</a></li>
+                            <li><a class="dropdown-item" href="#tips">Tips</a></li>
+                            <li><a class="dropdown-item" href="#nosotros">Nosotros</a></li>
+                            <li><a class="dropdown-item" href="#recomendaciones">Recomendaciones</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contáctanos</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search" id="form-busqueda">
+                    <input class="form-control me-2" type="search" id="buscador" placeholder="Buscar lanzamiento" aria-label="Buscar lanzamiento">
+                    <button class="btn btn-gh" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <!-- INICIO -->
+    <section id="home" class="container-fluid">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="custom-product-image" id="product-cube-container1">
+                    <img src="CONTENIDO/LOGO.png" alt="Logo de GameHaven" class="center-image">
+                </div>
+            </div>
+        </div>
+        <div class="hero-texto text-center">
+            <p class="hero-lema">Lanzamientos, noticias y recomendaciones de videojuegos.</p>
+            <a class="btn btn-gh" href="#ultimos-lanzamientos">Ver próximos lanzamientos</a>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS LANZAMIENTOS -->
+    <h1 id="ultimos-lanzamientos" class="text-center">Próximos lanzamientos</h1>
+    <p id="sin-resultados" class="text-center d-none" role="status">No encontramos lanzamientos con ese nombre.</p>
+    <div class="fila row row-cols-1 row-cols-md-1">
+        <div class="col lanzamiento">
+            <div class="card destacado">
+                <img src="CONTENIDO/Lanzamientos/Ereban.jpg" class="card-img-top" alt="Imagen de Ereban: Shadow Legacy">
+                <div class="card-body">
+                    <h2 class="card-title h5">EREBAN: Shadow Legacy</h2>
+                    <p class="card-text">Shadow Legacy es un trepidante juego de plataformas y sigilo en el que te convertirás en Ayana, la última descendiente de una raza olvidada.
+                        Aprovecha los poderes místicos de las sombras, los artilugios de alta tecnología y esquiva o mata para descubrir la verdad sobre tu pasado y la clave para salvar un universo moribundo y moralmente gris.</p>
+                    <div class="logos d-flex justify-content-end align-items-center align-self-center">
+                        <a href="https://www.ereban.com" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/informacion.png" alt="Página oficial de Ereban"></a>
+                        <a href="https://store.steampowered.com/app/1671360/Ereban_Shadow_Legacy/" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/social.png" alt="Ereban en Steam"></a>
+                        <a href="https://youtu.be/Dz9ZyIJV_nA" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/youtube.png" alt="Tráiler de Ereban"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="inferior fila row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+        <div class="col lanzamiento">
+            <div class="card h-100">
+                <img src="CONTENIDO/Lanzamientos/Planet of lana.jpg" class="card-img-top" alt="Imagen de Planet of Lana">
+                <div class="card-body">
+                    <h2 class="card-title h5">Planet of Lana</h2>
+                    <p class="card-text">Una joven y su leal amiga se embarcan en una misión de rescate a través de un colorido mundo lleno de frías máquinas y criaturas desconocidas.</p>
+                    <div class="logos d-flex justify-content-end align-items-center align-self-center">
+                        <a href="https://thunderfulgames.com/games/planet-of-lana/" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/informacion.png" alt="Página oficial de Planet of Lana"></a>
+                        <a href="https://store.steampowered.com/app/1608230/Planet_of_Lana/" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/social.png" alt="Planet of Lana en Steam"></a>
+                        <a href="https://youtu.be/4BBe2VXmT9U" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/youtube.png" alt="Tráiler de Planet of Lana"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col lanzamiento">
+            <div class="card h-100">
+                <img src="CONTENIDO/Lanzamientos/Eiyuden Chronicle.jpg" class="card-img-top" alt="Imagen de Eiyuden Chronicle">
+                <div class="card-body">
+                    <h2 class="card-title h5">Eiyuden Chronicle</h2>
+                    <p class="card-text">El Imperio galdeo ha superado a otras naciones y ha descubierto una tecnología que amplifica la magia de las lentes rúnicas.</p>
+                    <div class="logos d-flex justify-content-end align-items-center align-self-center">
+                        <a href="https://eiyudenchronicle.com" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/informacion.png" alt="Página oficial de Eiyuden Chronicle"></a>
+                        <a href="https://store.steampowered.com/app/1658280/Eiyuden_Chronicle_Hundred_Heroes/" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/social.png" alt="Eiyuden Chronicle en Steam"></a>
+                        <a href="https://youtu.be/YwLzI5OFXto" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/youtube.png" alt="Tráiler de Eiyuden Chronicle"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col lanzamiento">
+            <div class="card h-100">
+                <img src="CONTENIDO/Lanzamientos/Demon Slayer.png" class="card-img-top" alt="Imagen de Demon Slayer">
+                <div class="card-body">
+                    <h2 class="card-title h5">Demon Slayer</h2>
+                    <p class="card-text">Los lugares emblemáticos del anime Demon Slayer: Kimetsu no Yaiba, como el monte Fujikasane y Asakusa, ¡aparecerán como tableros!</p>
+                    <div class="logos d-flex justify-content-end align-items-center align-self-center">
+                        <a href="https://store.steampowered.com/search/?term=Demon+Slayer" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/social.png" alt="Buscar Demon Slayer en Steam"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col lanzamiento">
+            <div class="card h-100">
+                <img src="CONTENIDO/Lanzamientos/Manor Lords.jpg" class="card-img-top" alt="Imagen de Manor Lords">
+                <div class="card-body">
+                    <h2 class="card-title h5">Manor Lords</h2>
+                    <p class="card-text">Próximo juego de estrategia para PC que combina una construcción de ciudades profunda, orgánica y realista con batallas tácticas a gran escala.</p>
+                    <div class="logos d-flex justify-content-end align-items-center align-self-center">
+                        <a href="https://manorlords.com" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/informacion.png" alt="Página oficial de Manor Lords"></a>
+                        <a href="https://store.steampowered.com/app/1363080/Manor_Lords/" target="_blank" rel="noopener"><img src="CONTENIDO/Lanzamientos/social.png" alt="Manor Lords en Steam"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN NOSOTROS -->
+    <h1 id="nosotros" class="text-center">Nosotros</h1>
+    <div class="container">
+        <div class="row g-4 justify-content-center" id="R3">
+            <div class="col-lg-4 col-md-6">
+                <div class="Nosotros">
+                    <img src="CONTENIDO/Nosotros/LG1.png" alt="Ícono de la sección Nosotros: historia">
+                    <p>En este vasto océano digital, cada juego narra su propia epopeya. Desde los antiguos hitos que forjaron eras hasta las perlas olvidadas que anhelan ser halladas, aquí reside la esencia de la industria en cada rincón y momento.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="Nosotros">
+                    <img src="CONTENIDO/Nosotros/LG2.png" alt="Ícono de la sección Nosotros: comunidad">
+                    <p>Somos más que una simple tienda de videojuegos. Somos un punto de encuentro para los amantes de lo mítico, lo auténtico, lo legendario en el mundo de los videojuegos. Aquí, no solo encontrarás títulos originales, sino también una experiencia que trasciende lo ordinario.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="Nosotros">
+                    <img src="CONTENIDO/Nosotros/LG3.png" alt="Ícono de la sección Nosotros: legado">
+                    <p>En nuestra tienda de videojuegos originales, cada título cuenta una historia única. Desde los clásicos que marcaron generaciones hasta las joyas ocultas que aguardan ser descubiertas, aquí encontrarás el legado de la industria en cada estante.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN TIPS -->
+    <h1 id="tips" class="text-center">Tips</h1>
+    <div class="fila row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Revisa los requisitos</h2>
+                <p class="card-text">Antes de comprar un juego de PC, compara los requisitos mínimos con tu equipo para evitar sorpresas.</p>
+            </div></div>
+        </div>
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Mira el tráiler y el gameplay</h2>
+                <p class="card-text">Un tráiler muestra lo mejor del juego; un video de gameplay muestra cómo se siente jugarlo.</p>
+            </div></div>
+        </div>
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Usa la lista de deseos</h2>
+                <p class="card-text">Guarda los lanzamientos que te interesan en la lista de deseos de tu tienda y recibe aviso cuando salgan o bajen de precio.</p>
+            </div></div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN NOTICIAS -->
+    <h1 id="noticias" class="text-center">Noticias</h1>
+    <div class="container">
+        <div class="carousel slide" id="carouselExampleControls" data-bs-ride="carousel" aria-label="Noticias destacadas">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-caption">
+                        <p class="carousel-text">Una empresa utiliza las GPU de los jugadores para crear pornografía con IA a cambio de skins de Fortnite y tarjetas regalo de Roblox</p>
+                    </div>
+                    <img src="CONTENIDO/Noticias/Nt1.jpeg" class="d-block w-100 img-fluid" alt="Imagen de la noticia sobre el uso de GPU de jugadores">
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-caption">
+                        <p class="carousel-text">El nuevo juego de Shin Chan revienta por completo las redes sociales. El anuncio de su llegada a occidente le convirtió en trending topic durante horas</p>
+                    </div>
+                    <img src="CONTENIDO/Noticias/Nt2.jpg" class="d-block w-100 img-fluid" alt="Imagen de la noticia sobre el juego de Shin Chan">
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-caption">
+                        <p class="carousel-text">PUBG Mobile facturó 259 millones de dólares en enero. Con estos ingresos, el battle royale se convertiría en el segundo juego móvil con más ingresos del pasado mes</p>
+                    </div>
+                    <img src="CONTENIDO/Noticias/Nt3.jpg" class="d-block w-100 img-fluid" alt="Imagen de la noticia sobre los ingresos de PUBG Mobile">
+                </div>
+                <div class="carousel-item">
+                    <div class="carousel-caption">
+                        <p class="carousel-text">Fall Guys y una colaboración con Sonic que es pura velocidad</p>
+                    </div>
+                    <img src="CONTENIDO/Noticias/Nt4.jpg" class="d-block w-100 img-fluid" alt="Imagen de la noticia sobre la colaboración de Fall Guys y Sonic">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev" id="R2">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- SECCIÓN RECOMENDACIONES -->
+    <h1 id="recomendaciones" class="text-center">Recomendaciones</h1>
+    <div class="fila row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Hollow Knight</h2>
+                <p class="card-text">Aventura de exploración en 2D con combates exigentes y un mundo subterráneo lleno de secretos.</p>
+            </div></div>
+        </div>
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Hades</h2>
+                <p class="card-text">Acción rápida en la que escapas del inframundo griego, con una historia que avanza en cada intento.</p>
+            </div></div>
+        </div>
+        <div class="col">
+            <div class="card h-100"><div class="card-body">
+                <h2 class="card-title h5">Stardew Valley</h2>
+                <p class="card-text">Un juego tranquilo de granja: cultiva, pesca, explora minas y conoce a los habitantes del pueblo.</p>
+            </div></div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CONTÁCTANOS -->
+    <h1 id="contacto" class="text-center">Contáctanos</h1>
+    <div class="container">
+        <form id="form-contacto" class="needs-validation" novalidate>
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" required>
+                <div class="invalid-feedback">Escribe tu nombre.</div>
+            </div>
+            <div class="mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="correo" required>
+                <div class="invalid-feedback">Escribe un correo válido.</div>
+            </div>
+            <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                <div class="invalid-feedback">Escribe tu mensaje.</div>
+            </div>
+            <button type="submit" class="btn btn-gh">Enviar mensaje</button>
+            <p id="contacto-estado" class="mt-3" role="status"></p>
+        </form>
+    </div>
+    </main>
+
+    <footer class="text-center py-4">
+        <small>GameHaven · Proyecto académico</small>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="ScriptP.js"></script>
+</body>
+</html>

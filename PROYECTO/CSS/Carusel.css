@@ -1,0 +1,37 @@
+.carousel {
+    margin-bottom: 2rem;
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid var(--borde);
+}
+
+.carousel-item img {
+    aspect-ratio: 16 / 7;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 4rem 3rem 1.5rem;
+    text-align: left;
+    background: linear-gradient(to top, rgba(10, 6, 18, 0.95), transparent);
+    z-index: 10;
+}
+
+.carousel-text {
+    max-width: 720px;
+    margin: 0;
+    color: var(--texto);
+    font-family: var(--fuente-titulos);
+    font-weight: 600;
+    font-size: clamp(0.95rem, 2vw, 1.35rem);
+    line-height: 1.35;
+}
+
+@media (max-width: 575px) {
+    .carousel-item img { aspect-ratio: 4 / 5; }
+    .carousel-caption { padding: 3rem 1rem 1rem; }
+}

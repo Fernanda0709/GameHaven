@@ -1,0 +1,121 @@
+/* Sistema de color y tipografía de GameHaven */
+:root {
+    --fondo: #0a0612;
+    --superficie: #141022;
+    --borde: rgba(255, 255, 255, 0.09);
+    --texto: #f2eeff;
+    --texto-suave: #a9a1c4;
+    --violeta: #7b2cff;
+    --magenta: #ff2e93;
+    --cian: #19e3d0;
+    --degradado: linear-gradient(90deg, var(--violeta), var(--magenta));
+    --fuente-titulos: "Chakra Petch", "Segoe UI", sans-serif;
+    --fuente-texto: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--fuente-texto);
+    margin: 0;
+    padding: 56px 0 0; /* espacio para la barra fija */
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.65;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1100px;
+    margin: 0 auto 2rem;
+    padding: 0 20px;
+}
+
+/* Títulos de sección */
+h1, h2, .navbar-brand {
+    font-family: var(--fuente-titulos);
+}
+
+h1 {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    font-weight: 700;
+    margin: 5rem 0 2.5rem;
+    scroll-margin-top: 80px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    margin: 0.7rem auto 0;
+    border-radius: 2px;
+    background: var(--degradado);
+}
+
+h2 { margin-bottom: 0.5rem; }
+p { margin-bottom: 1rem; }
+
+/* Filas de tarjetas */
+.fila {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* Botón principal */
+.btn-gh {
+    background: var(--degradado);
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    padding: 0.55rem 1.4rem;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-gh:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(255, 46, 147, 0.35);
+}
+
+/* Foco visible para teclado */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 3px solid var(--cian);
+    outline-offset: 2px;
+}
+
+/* Formulario de contacto */
+#form-contacto {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+}
+
+#form-contacto .form-control {
+    background-color: var(--fondo);
+    color: var(--texto);
+    border-color: var(--borde);
+}
+
+#form-contacto .form-control:focus {
+    border-color: var(--violeta);
+    box-shadow: 0 0 0 0.25rem rgba(123, 44, 255, 0.35);
+}
+
+#sin-resultados { color: var(--texto-suave); }
+
+footer {
+    margin-top: 4rem;
+    border-top: 1px solid var(--borde);
+    color: var(--texto-suave);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn-gh, .card { transition: none; }
+}
